@@ -2,6 +2,11 @@
 
 A modern, full-stack travel planning web application built with **React, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Recharts, and Lucide Icons**.
 
+### Local URLs
+- **Frontend App:** [http://localhost:5173](http://localhost:5173)
+- **Backend API:** [http://localhost:5001/api](http://localhost:5001/api)
+- **API Health Check:** [http://localhost:5001/api/health](http://localhost:5001/api/health)
+
 ---
 
 ## Features
